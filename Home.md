@@ -1,6 +1,6 @@
-## 学习记录
+# 学习记录
 
-## ARTS(WEEK)
+### ARTS(WEEK)
 
 *  是 Algorithm、Review、Technique、Share 
 
